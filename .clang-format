@@ -1,0 +1,24 @@
+# This file is auto-generated
+BasedOnStyle: LLVM
+Language: Cpp
+Standard: c++23
+
+# Indentation & Spacing
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ColumnLimit: 120
+
+# Braces (Attach = K&R style; change to Allman if you prefer braces on new lines)
+BreakBeforeBraces: Attach
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+
+# Pointers & References (int* ptr, const std::string& name)
+PointerAlignment: Left
+ReferenceAlignment: Left
+
+# Includes
+SortIncludes: CaseInsensitive
+IncludeBlocks: Regroup
