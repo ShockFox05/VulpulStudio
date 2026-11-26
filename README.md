@@ -19,5 +19,5 @@ cmake -B build
 cmake --build build
 ```
 
-[VulpulStudio](https://github.com/ShockFox05/VulpulStudio) © 2026 by [ShockFox05](https://github.com/ShockFox05) is licensed under the [Apache License 2.0](LICENSE). 
+[VulpulStudio](https://github.com/ShockFox05/VulpulStudio) © 2026 by [ShockFox05](https://github.com/ShockFox05) is licensed under the [Apache License 2.0](LICENSE).  
 [![GitHub License](https://img.shields.io/badge/License-Apache_2.0-D22128?style=for-the-badge&logo=apache&logoColor=white&labelColor=orange)](LICENSE)
