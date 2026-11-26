@@ -1,6 +1,6 @@
-cmake_minimum_required(VERSION 4.0)
-project(VulpulEngine)
+cmake_minimum_required(VERSION 3.31)
+project(VulpulStudio)
 
 set(CMAKE_CXX_STANDARD 23)
 
-add_executable(VulpulEngine main.cpp)
+add_executable(VulpulStudio main.cpp)
