@@ -1,19 +1,19 @@
 # VulpulStudio
-A modular 2D and 3D game development environment using **VulpulEngine**(currently in EARLY development).
+A modular 2D and 3D game development environment using **VulpulEngine** (currently in EARLY development).
 > **Note:** This repository is in its initial set-up phase. Core editor systems and engine are actively being built.
 
 ## Planned Features
-* **Live Play-in-Editor(PIE):** Run and debug game logic directly inside the viewport.
+* **Live Play-in-Editor (PIE):** Run and debug game logic directly inside the viewport.
 * **One-Click Client & Server Builds:** Package standalone games and servers built on **VulpulEngine**.
 
 ## Building
 ### Prerequisites
-* **CMake** 3.25 or higher(3.31 is used for development)
-* A **C++23** Compatible compiler (MSCV, GCC13+, or Clang 16+)
+* **CMake** 3.25 or higher (3.31 is used for development)
+* A **C++23** Compatible compiler (MSVC, GCC13+, or Clang 16+)
 
 ### Compile from Source
 ```bash
-git clone https://github.com
+git clone https://github.com/ShockFox05/VulpulStudio.git
 cd VulpulStudio
 cmake -B build
 cmake --build build
