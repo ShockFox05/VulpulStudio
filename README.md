@@ -1,6 +1,7 @@
 # VulpulStudio
-A modular 2D and 3D game development environment using **VulpulEngine** (currently in EARLY development).
-> **Note:** This repository is in its initial set-up phase. Core editor systems and engine are actively being built.
+A modular 2D and 3D game development environment using **[VulpulEngine](https://github.com/ShockFox05/VulpulEngine)** (currently in EARLY development).
+> [!NOTE]  
+> This repository is in its initial set-up phase. Core editor systems and engine are actively being built.
 
 ## Planned Features
 * **Live Play-in-Editor (PIE):** Run and debug game logic directly inside the viewport.
