@@ -6,6 +6,9 @@ A modular 2D and 3D game development environment using **[VulpulEngine](https://
 ## Planned Features
 * **Live Play-in-Editor (PIE):** Run and debug game logic directly inside the viewport.
 * **One-Click Client & Server Builds:** Package standalone games and servers built on **VulpulEngine**.
+* **3D Architectural Styles/Presets:** Voxel, Freeform Mesh, Heightmap Terrain + Freeform Props, Smooth Voxels, and Snap-Piece* (actively being developed)
+* **2.5D Architectural Styles/Presets:** Tile-Based 3D(DOOM), TBD
+* **2D Architectural Styles/Presets:** Tile Grid, Continuous 2D Space, TBD
 
 ## Building
 ### Prerequisites
